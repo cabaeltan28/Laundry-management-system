@@ -33,7 +33,7 @@ The Laundry Management System is a software application designed to help manage 
 8. Open the project in your browser.
 
 Example:
-http://localhost/Laundry-Management-System/
+http://localhost/LaundryFlow-final/
 
 ## Project Documents
 - Software Requirements Specification (SRS)
