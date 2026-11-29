@@ -1,7 +1,7 @@
 
 # Laundry Management System
 
-# TAKE NOTES- our group only have one member had a laptop so in building our project we are using only this github account throughout the whole semester thats why the other member's github account was only invited but did not push , pull and commits.
+## TAKE NOTES- our group only have one member had a laptop so in building our project we are using only this github account throughout the whole semester thats why the other member's github account was only invited but did not push , pull and commits.
 
 ## Project Description
 The Laundry Management System is a software application designed to help manage laundry shop operations, customer records, laundry transactions, and service monitoring.
